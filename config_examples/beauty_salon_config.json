@@ -1,0 +1,43 @@
+{
+  "business_name": "Beauty Studio Elite",
+  "niche": "beauty_salon",
+  "services": [
+    {
+      "name": "Стрижка женская",
+      "price": "50₾",
+      "description": "Профессиональная стрижка с укладкой"
+    },
+    {
+      "name": "Окрашивание",
+      "price": "100₾",
+      "description": "Полное окрашивание волос премиум красителями"
+    },
+    {
+      "name": "Мелирование",
+      "price": "120₾",
+      "description": "Классическое или калифорнийское мелирование"
+    },
+    {
+      "name": "Маникюр",
+      "price": "40₾",
+      "description": "Классический или аппаратный маникюр с покрытием"
+    },
+    {
+      "name": "Педикюр",
+      "price": "45₾",
+      "description": "Медицинский педикюр с покрытием"
+    },
+    {
+      "name": "Наращивание ресниц",
+      "price": "80₾",
+      "description": "Классика, 2D или 3D объём"
+    }
+  ],
+  "schedule": "10:00-20:00, пн-сб",
+  "address": "Тбилиси, ул. Чавчавадзе 20",
+  "phone": "+995555234567",
+  "bot_token": "YOUR_BOT_TOKEN_HERE",
+  "gemini_api_key": "YOUR_GEMINI_KEY_HERE",
+  "owner_telegram_id": 123456789,
+  "language": "ru"
+}

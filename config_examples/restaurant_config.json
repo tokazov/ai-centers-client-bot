@@ -1,0 +1,38 @@
+{
+  "business_name": "Bella Italia",
+  "niche": "restaurant",
+  "services": [
+    {
+      "name": "Паста Карбонара",
+      "price": "25₾",
+      "description": "Классическая итальянская паста с беконом и сливками"
+    },
+    {
+      "name": "Пицца Маргарита",
+      "price": "30₾",
+      "description": "Томаты, моцарелла, базилик"
+    },
+    {
+      "name": "Ризотто с грибами",
+      "price": "28₾",
+      "description": "Кремовое ризотто с белыми грибами"
+    },
+    {
+      "name": "Тирамису",
+      "price": "15₾",
+      "description": "Традиционный итальянский десерт"
+    },
+    {
+      "name": "Брускетта",
+      "price": "12₾",
+      "description": "Хрустящий хлеб с томатами и базиликом"
+    }
+  ],
+  "schedule": "11:00-23:00, ежедневно",
+  "address": "Тбилиси, ул. Руставели 15",
+  "phone": "+995555123456",
+  "bot_token": "YOUR_BOT_TOKEN_HERE",
+  "gemini_api_key": "YOUR_GEMINI_KEY_HERE",
+  "owner_telegram_id": 123456789,
+  "language": "ru"
+}

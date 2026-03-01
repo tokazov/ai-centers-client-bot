@@ -1,0 +1,48 @@
+{
+  "business_name": "FastFood Express",
+  "niche": "delivery",
+  "services": [
+    {
+      "name": "Доставка в пределах города",
+      "price": "5₾",
+      "description": "30-45 минут"
+    },
+    {
+      "name": "Экспресс-доставка",
+      "price": "10₾",
+      "description": "15-20 минут"
+    },
+    {
+      "name": "Доставка за город",
+      "price": "от 15₾",
+      "description": "Рассчитывается индивидуально"
+    },
+    {
+      "name": "Бургер классический",
+      "price": "18₾",
+      "description": "Говядина, овощи, фирменный соус"
+    },
+    {
+      "name": "Картофель фри",
+      "price": "8₾",
+      "description": "Большая порция"
+    },
+    {
+      "name": "Напитки 0.5л",
+      "price": "5₾",
+      "description": "Кола, Спрайт, Фанта"
+    },
+    {
+      "name": "Комбо набор",
+      "price": "30₾",
+      "description": "Бургер + картофель + напиток"
+    }
+  ],
+  "schedule": "10:00-23:00, ежедневно",
+  "address": "Зона доставки: весь Тбилиси",
+  "phone": "+995555345678",
+  "bot_token": "YOUR_BOT_TOKEN_HERE",
+  "gemini_api_key": "YOUR_GEMINI_KEY_HERE",
+  "owner_telegram_id": 123456789,
+  "language": "ru"
+}
